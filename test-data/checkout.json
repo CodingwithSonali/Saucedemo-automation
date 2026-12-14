@@ -1,0 +1,14 @@
+{
+  "valid": { "firstName": "Asha", "lastName": "Patil", "postalCode": "411001" },
+  "validVariants": [
+    { "label": "hyphenated first name and apostrophe in last name", "firstName": "Mary-Jane", "lastName": "O'Brien", "postalCode": "411001" },
+    { "label": "alphanumeric postal code", "firstName": "John", "lastName": "Smith", "postalCode": "SW1A 1AA" },
+    { "label": "non-Latin characters", "firstName": "आशा", "lastName": "पाटील", "postalCode": "411001" }
+  ],
+  "invalid": [
+    { "label": "missing first name", "firstName": "", "lastName": "Patil", "postalCode": "411001", "error": "Error: First Name is required" },
+    { "label": "missing last name", "firstName": "Asha", "lastName": "", "postalCode": "411001", "error": "Error: Last Name is required" },
+    { "label": "missing postal code", "firstName": "Asha", "lastName": "Patil", "postalCode": "", "error": "Error: Postal Code is required" },
+    { "label": "all fields empty", "firstName": "", "lastName": "", "postalCode": "", "error": "Error: First Name is required" }
+  ]
+}
